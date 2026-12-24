@@ -68,7 +68,7 @@
 |---|---|---|
 | **[Xnoll SaaS Business Suite](https://xnoll.com/)** | Multi-tenant platform with central SSO, company management, role-based access, subscription billing, WhatsApp Business API and online booking | Laravel · MySQL · Redis |
 | **Xnoll ERP + AI** | Item master, stock movements, BOM &amp; production, job work, GST invoicing, plus AI product content, image generation, email drafts and prompt management | Laravel · OpenAI · Gemini |
-| **[TracxTMS](https://tracxtms.com/)** | Transport management for 250+ carriers in Canada &amp; the USA: dispatch, drag-and-drop scheduling, Stripe billing, Samsara tracking, scheduled reports | Laravel · React · Redis · Stripe |
+| **[TracxTMS](https://tracxtms.com/)** | Transport management for 250+ carriers in Canada &amp; the USA: **AI load creation from uploaded PDFs (Gemini, live)**, dispatch, drag-and-drop scheduling, Stripe billing, Samsara tracking, scheduled reports | Laravel · React · Gemini · Redis · Stripe |
 | **[Tranzep](https://tranzep.com/)** | Truck booking and load marketplace for India: load/truck search, bidding, real-time chat, document verification | Laravel · React · Pusher |
 | **[Influencer Management](https://influencer.ae/)** | API-first platform for brands and influencers with campaign workflows, Google Drive &amp; Slack integration, field-level access | Laravel · MongoDB · Vue |
 
@@ -88,7 +88,7 @@ More case studies and live links: **[milinddaraniya.com/portfolio](https://milin
 ## 💼 Experience
 
 **Senior PHP Developer · Codemink Technologies Pvt. Ltd.** &nbsp;·&nbsp; *Mar 2024 – Present*<br>
-TracxTMS for 250+ transport companies in Canada &amp; the USA: scheduling, dispatch, Stripe and tracking workflows, with AI-assisted development.
+TracxTMS for 250+ transport companies in Canada &amp; the USA. Built AI-powered load creation with the Gemini API: users upload a PDF and the load is created automatically (about 90% accuracy on known formats, live with customers). Also scheduling, dispatch, Stripe and tracking workflows.
 
 **Senior PHP Developer · Scrumwheel Technologies** &nbsp;·&nbsp; *Apr 2016 – Feb 2024*<br>
 Full project lifecycle: Laravel builds and migrations, Magento commerce integrations, Bexio and ShippyPro APIs, code reviews and mentoring.
