@@ -1,127 +1,120 @@
-# Milind Daraniya
+<div align="center">
 
-**Senior PHP Laravel Developer | Full Stack (Laravel + React) | AI/LLM Integration | SaaS & ERP**  
-📍 India | 🌍 Open to Remote (India / worldwide) and Hybrid roles · Full-time or contract
+# Hi, I'm Milind Daraniya 👋
 
-🌐 https://milinddaraniya.com •  
-💼 https://www.linkedin.com/in/milind-daraniya •  
-✉️ mkdaraniya@gmail.com
+### Senior PHP Laravel Developer · Full Stack (Laravel + React) · AI/LLM Integration
 
----
+**10+ years building SaaS, ERP and logistics platforms that businesses run on every day.**
 
-## 👋 About Me
+[![Website](https://img.shields.io/badge/Website-milinddaraniya.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://milinddaraniya.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Milind_Daraniya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milind-daraniya)
+[![Email](https://img.shields.io/badge/Email-mkdaraniya@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mkdaraniya@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-Download_PDF-2E7D32?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://milinddaraniya.com/uploads/Milind_resume.pdf)
 
-I'm Milind. I'm a senior PHP developer with 10+ years of experience building web and desktop applications with Laravel and modern PHP. I like solving real business problems and turning them into simple, reliable software.
+📍 Ahmedabad, India &nbsp;·&nbsp; 🌍 Open to Remote (India / worldwide) and Hybrid &nbsp;·&nbsp; 💼 Full-time or contract
 
-Most of my work is on backend systems, but I also handle frontend screens, APIs, and deployment when a project needs it. I have worked on multi-tenant SaaS modules, ERP-style workflows, admin panels, and cross-platform desktop apps.
-
-I write code and find bugs by hand. I also use AI tools alongside that work for planning, tests, documentation, and code review, but the final call is mine. I check ideas, test changes, and take responsibility for what ships.
-
-I like teams where I can understand the domain, ask clear questions, and ship steady improvements. I'm comfortable working with GitHub, Slack, Microsoft Teams, and CI/CD pipelines.
+</div>
 
 ---
 
-## 🧰 Tech & Integrations I Work With
+## 🚀 At a Glance
 
-**Backend & Databases**
-- PHP and Laravel: Eloquent, Jobs, Queues, Middleware, Blade, Passport
-- MySQL, MongoDB
-- Redis for caching and queues
-- Magento 2 modules and theme customisation
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>10+ years</h3>PHP &amp; Laravel in production</td>
+    <td align="center" width="25%"><h3>250+ carriers</h3>run on TracxTMS in Canada &amp; the USA</td>
+    <td align="center" width="25%"><h3>Multi-tenant SaaS</h3>SSO, RBAC, subscription billing</td>
+    <td align="center" width="25%"><h3>AI / LLM</h3>OpenAI &amp; Gemini in real products</td>
+  </tr>
+</table>
+
+## 👨‍💻 About Me
+
+- I build **backend-heavy business software**: multi-tenant SaaS, ERP, transport management and marketplaces.
+- I own features **end to end**: database design, REST APIs, React screens, queues, deployment and support.
+- I use **AI tools** for planning, tests, docs and code review, but I write, check and own every change that ships.
+- I like product teams where I can learn the domain, ask clear questions and ship steady improvements.
+
+## 🧰 Tech Stack
+
+**Backend & Data**
+
+[![Backend](https://skillicons.dev/icons?i=php,laravel,mysql,mongodb,redis&perline=10)](https://skillicons.dev)
 
 **Frontend**
-- HTML5, CSS3, Bootstrap, Sass/LESS
-- React for SPAs and Electron desktop apps
-- Next.js
-- Simple, practical JavaScript for production UIs
 
-**Desktop / Cross-platform**
-- Electron + React for offline apps with local filesystem access and installers
-- Built an offline cross-platform Booking Desktop App as a demo/product
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,js,html,css,bootstrap,sass&perline=10)](https://skillicons.dev)
 
-**APIs, Integrations & DevOps**
-- RESTful APIs, webhooks, OAuth, and Laravel Passport / Sanctum
-- Payment gateways: Razorpay, Stripe, PayPal, PayU, with secure handling
-- Third-party integrations: WhatsApp Business API, Slack, Google Drive, Samsara, external CRMs and APIs
-- AI model integrations: OpenAI and Gemini for content, image, email, and prompt workflows
-- Git, GitHub, CI/CD with GitHub Actions, Docker, and deployments to AWS (EC2 / S3 / RDS), VPS, or shared hosting
+**DevOps, Cloud & Desktop**
 
-**Architecture & Product**
-- Multi-tenant and SaaS architecture with tenant scoping and RBAC
-- ERP-style flows: items, stock movements, work orders, invoices
-- Secure auth, role-based authorization, migrations, and seeders
-- Scheduler and queues for reports, sync jobs, and background work
+[![DevOps](https://skillicons.dev/icons?i=aws,docker,githubactions,git,electron&perline=10)](https://skillicons.dev)
 
----
+**AI, Payments & Integrations**
 
-## 🔎 What I Build / Strengths
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Prompt Management](https://img.shields.io/badge/Prompt_Management-555555?style=flat-square)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
+![PayPal](https://img.shields.io/badge/PayPal-003087?style=flat-square&logo=paypal&logoColor=white)
+![Magento](https://img.shields.io/badge/Magento_2-EE672F?style=flat-square&logo=magento&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_Business_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack_API-4A154B?style=flat-square&logo=slack&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs%20%7C%20Webhooks%20%7C%20OAuth-555555?style=flat-square)
 
-- Hands-on coding and debugging: I trace bugs, read logs, and fix root causes before reaching for shortcuts
-- Multi-tenant SaaS platforms with tenant isolation, role access, and billing
-- ERP modules: inventory, stock movements, purchase and production workflows
-- Admin dashboards and internal tools with clean, practical UX (Bootstrap / AdminLTE)
-- Cross-platform desktop apps for offline-first work (booking, field tools)
-- API-first systems with sensible database design for scale and maintenance
-- Balanced AI use for planning, tests, docs, and reviews; I verify every suggestion before release
+## ⭐ Featured Work
 
-I focus on business value, reliable logic, and code that other developers can maintain.
+| Project | What I built | Stack |
+|---|---|---|
+| **[Xnoll SaaS Business Suite](https://xnoll.com/)** | Multi-tenant platform with central SSO, company management, role-based access, subscription billing, WhatsApp Business API and online booking | Laravel · MySQL · Redis |
+| **Xnoll ERP + AI** | Item master, stock movements, BOM &amp; production, job work, GST invoicing, plus AI product content, image generation, email drafts and prompt management | Laravel · OpenAI · Gemini |
+| **[TracxTMS](https://tracxtms.com/)** | Transport management for 250+ carriers in Canada &amp; the USA: dispatch, drag-and-drop scheduling, Stripe billing, Samsara tracking, scheduled reports | Laravel · React · Redis · Stripe |
+| **[Tranzep](https://tranzep.com/)** | Truck booking and load marketplace for India: load/truck search, bidding, real-time chat, document verification | Laravel · React · Pusher |
+| **[Influencer Management](https://influencer.ae/)** | API-first platform for brands and influencers with campaign workflows, Google Drive &amp; Slack integration, field-level access | Laravel · MongoDB · Vue |
 
----
+More case studies and live links: **[milinddaraniya.com/portfolio](https://milinddaraniya.com/portfolio)**
 
-## ⭐ Notable Projects
+## 📦 Open Source on GitHub
 
-More detail and live links are on my portfolio: https://milinddaraniya.com/portfolio
+| Repository | Description |
+|---|---|
+| [**cache-graph**](https://github.com/mkdaraniya/cache-graph) | Laravel package: cache dependency graph with smart invalidation, no cache tags needed |
+| [**laravel-react-crm**](https://github.com/mkdaraniya/laravel-react-crm) | CRM with Kanban pipeline, deals, invoices and tasks (Laravel 13 API + React 18) |
+| [**laravel-hrms**](https://github.com/mkdaraniya/laravel-hrms) | HRMS with attendance, leave, payroll, performance and custom roles &amp; permissions |
+| [**ecommerce**](https://github.com/mkdaraniya/ecommerce) | Multi-vendor marketplace: vendors, commissions, payouts, Stripe/PayPal, Sanctum API |
+| [**xnoll_Inventory_desktop**](https://github.com/mkdaraniya/xnoll_Inventory_desktop) | Offline-first desktop inventory &amp; billing app (Electron + React + SQLite) |
+| [**Clinic-Product-Appointment-Manager**](https://github.com/mkdaraniya/Clinic-Product-Appointment-Manager) | Clinic appointments, product catalogue and activity logs (Laravel) |
 
-- **[Xnoll — SaaS Business Suite](https://xnoll.com/)** — A multi-tenant SaaS platform with central SSO, company management, role-based access, subscription billing, WhatsApp Business API, support flows, and a complete online booking system for service businesses.
+## 💼 Experience
 
-- **Xnoll ERP** — ERP module for manufacturing and inventory teams: item master, stock movements, BOM and production, job work, vendor-item mapping, and GST invoicing.
+**Senior PHP Developer · Codemink Technologies Pvt. Ltd.** &nbsp;·&nbsp; *Mar 2024 – Present*<br>
+TracxTMS for 250+ transport companies in Canada &amp; the USA: scheduling, dispatch, Stripe and tracking workflows, with AI-assisted development.
 
-- **[Tranzep](https://tranzep.com/)** — Truck booking and load marketplace in India with load/truck search, bidding, React dashboards, Pusher chat, document verification, and admin controls.
+**Senior PHP Developer · Scrumwheel Technologies** &nbsp;·&nbsp; *Apr 2016 – Feb 2024*<br>
+Full project lifecycle: Laravel builds and migrations, Magento commerce integrations, Bexio and ShippyPro APIs, code reviews and mentoring.
 
-- **[TracxTMS](https://tracxtms.com/)** — Transport management used by 250+ carriers in Canada and the USA. Built with Laravel, React, Redis, MySQL, Stripe, Samsara, scheduled reports, CSV exports, and drag-and-drop scheduling.
+## 🎯 What I'm Looking For
 
-- **[Influencer Management System](https://influencer.ae/)** — API-first platform for brands and influencers with campaign workflows, Google Drive and Slack integration, MongoDB, Vue admin screens, and field-level role access.
+**Senior PHP / Laravel**, **Full Stack (Laravel + React)** or **Backend** roles · full-time or freelance/contract · remote first (India or worldwide), hybrid next · product teams that care about clean code and long-term quality.
 
-- **Other shipped work** — Magento 2 webshops, Swant, HRMS, React CRM, and a Laravel cache graph package.
+## 📊 GitHub Activity
 
----
+<div align="center">
 
-## Where I've Worked
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mkdaraniya&theme=github-dark-blue&hide_border=true&background=0D1117" />
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=mkdaraniya&theme=default&hide_border=true" />
+</picture>
 
-- **Codemink Technologies Pvt. Ltd.** (Mar 2024 – Present) — Senior PHP Developer on TracxTMS for 250+ transport companies in Canada and the USA; scheduling, dispatch, Stripe, and tracking workflows, with AI-assisted development.
-- **Scrumwheel Technologies** (Apr 2016 – Feb 2024) — Senior PHP Developer across the full project lifecycle, including Laravel migrations, Magento commerce integrations, Bexio and ShippyPro APIs, code reviews, and mentoring.
-
----
-
-## 📌 What I'm Looking For
-
-- **Senior PHP / Laravel Developer**, **Full Stack (Laravel + React)** or **Backend** roles
-- Full-time jobs or freelance / contract projects
-- Remote first (India or worldwide), hybrid next
-- Product teams that value clean code, testing, and long-term product thinking
+</div>
 
 ---
 
-## 📊 GitHub Snapshot
+<div align="center">
 
-These cards use public GitHub data only.
+**Have a Laravel or full-stack project in mind? Let's talk.**
 
-[![Milind's GitHub stats](https://github-stats-extended.vercel.app/api?username=mkdaraniya&show_icons=true&include_all_commits=true&hide=contribs,issues&hide_rank=true&theme=tokyonight)](https://github.com/mkdaraniya)
+[![Email me](https://img.shields.io/badge/Email_me-mkdaraniya@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mkdaraniya@gmail.com)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milind-daraniya)
 
-[![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=mkdaraniya&layout=compact&hide=HTML,CSS&theme=tokyonight)](https://github.com/mkdaraniya)
-
----
-
-## 📫 Contact
-
-- Website: https://milinddaraniya.com
-- LinkedIn: https://www.linkedin.com/in/milind-daraniya
-- Email: mkdaraniya@gmail.com
-
----
-
-## 🤝 How to Work With Me
-
-- Interested in hiring me? Email me or message me on LinkedIn. I can share project demos and architecture notes.
-- Want to collaborate? Open an issue on the related repo or fork it and send a PR.
-- I'm comfortable communicating over Slack and Microsoft Teams.
+</div>
