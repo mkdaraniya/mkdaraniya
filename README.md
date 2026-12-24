@@ -1,7 +1,7 @@
 # Milind Daraniya
 
-**PHP / Laravel & Full-stack Developer | SaaS, ERP & Cross-platform Apps**  
-📍 India | 🌍 Open to Remote and Onsite Opportunities
+**Senior PHP Laravel Developer | Full Stack (Laravel + React) | AI/LLM Integration | SaaS & ERP**  
+📍 India | 🌍 Open to Remote (India / worldwide) and Hybrid roles · Full-time or contract
 
 🌐 https://milinddaraniya.com •  
 💼 https://www.linkedin.com/in/milind-daraniya •  
@@ -44,7 +44,7 @@ I like teams where I can understand the domain, ask clear questions, and ship st
 - Payment gateways: Razorpay, Stripe, PayPal, PayU, with secure handling
 - Third-party integrations: WhatsApp Business API, Slack, Google Drive, Samsara, external CRMs and APIs
 - AI model integrations: OpenAI and Gemini for content, image, email, and prompt workflows
-- Git, GitHub, GitHub Actions, and deployments to VPS, shared hosting, or cloud
+- Git, GitHub, CI/CD with GitHub Actions, Docker, and deployments to AWS (EC2 / S3 / RDS), VPS, or shared hosting
 
 **Architecture & Product**
 - Multi-tenant and SaaS architecture with tenant scoping and RBAC
@@ -78,7 +78,7 @@ More detail and live links are on my portfolio: https://milinddaraniya.com/portf
 
 - **[Tranzep](https://tranzep.com/)** — Truck booking and load marketplace in India with load/truck search, bidding, React dashboards, Pusher chat, document verification, and admin controls.
 
-- **[ITracxTMS (TracxTMS)](https://tracxtms.com/)** — Transport management used by 250+ carriers in Canada and the USA. Built with Laravel, React, Redis, MySQL, Stripe, Samsara, scheduled reports, CSV exports, and drag-and-drop scheduling.
+- **[TracxTMS](https://tracxtms.com/)** — Transport management used by 250+ carriers in Canada and the USA. Built with Laravel, React, Redis, MySQL, Stripe, Samsara, scheduled reports, CSV exports, and drag-and-drop scheduling.
 
 - **[Influencer Management System](https://influencer.ae/)** — API-first platform for brands and influencers with campaign workflows, Google Drive and Slack integration, MongoDB, Vue admin screens, and field-level role access.
 
@@ -88,17 +88,17 @@ More detail and live links are on my portfolio: https://milinddaraniya.com/portf
 
 ## Where I've Worked
 
-- **Freelance Lead Software Developer** (2026) — Laravel ERP work, Magento and mobile REST API sync, and AI automation for product content, images, email drafts, and prompt management.
-- **Codeminks Technologies Pvt. Ltd.** (2024–2025) — Senior PHP Developer on TracxTMS for 250+ transport companies in Canada and the USA; scheduling, dispatch, Stripe, and tracking workflows.
-- **Scrumwheel Technologies** (2016–2024) — Senior PHP Developer across the full project lifecycle, including Laravel migrations, Magento commerce integrations, Bexio and ShippyPro APIs, code reviews, and mentoring.
+- **Codemink Technologies Pvt. Ltd.** (Mar 2024 – Present) — Senior PHP Developer on TracxTMS for 250+ transport companies in Canada and the USA; scheduling, dispatch, Stripe, and tracking workflows, with AI-assisted development.
+- **Scrumwheel Technologies** (Apr 2016 – Feb 2024) — Senior PHP Developer across the full project lifecycle, including Laravel migrations, Magento commerce integrations, Bexio and ShippyPro APIs, code reviews, and mentoring.
 
 ---
 
 ## 📌 What I'm Looking For
 
-- Full-time **PHP / Laravel Developer** or **Full-Stack** roles
-- Remote-first or hybrid teams that are open to distributed work
-- Teams that value clean code, testing, and long-term product thinking
+- **Senior PHP / Laravel Developer**, **Full Stack (Laravel + React)** or **Backend** roles
+- Full-time jobs or freelance / contract projects
+- Remote first (India or worldwide), hybrid next
+- Product teams that value clean code, testing, and long-term product thinking
 
 ---
 
